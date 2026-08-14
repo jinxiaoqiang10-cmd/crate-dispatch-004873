@@ -1,0 +1,13 @@
+{
+  "inspection_batch": "seal-004873",
+  "records": [
+    {
+      "crate_id": "CR-208",
+      "seal_condition": "Intact"
+    },
+    {
+      "crate_id": "CR-319",
+      "seal_condition": "Compromised"
+    }
+  ]
+}
